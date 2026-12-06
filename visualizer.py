@@ -26,6 +26,13 @@ class Visualizer:
             key = lambda x : self.data.elo[-1][x], # Sort by elo
             reverse = True
         ))
+        filtered_players = []
+        for player in all_players:
+            for month, ema_stats in self.data.ema:
+                if ema_stats[player]['nb games'] > 0: # Filter players with more than one game
+                    filtered_players.append(player)
+                    break
+        all_players = list(filtered_players)
 
         # Manual chunking
         def chunked(iterable, size):
