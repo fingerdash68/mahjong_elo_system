@@ -43250,6 +43250,1644 @@
                     }
                 }
             ]
+        },
+        {
+            "players": [
+                "Franck",
+                "Marc",
+                "Sebastien",
+                "Anna"
+            ],
+            "end_points": [
+                -11,
+                -128,
+                149,
+                -10
+            ],
+            "date": "2026-12-19T14:10:20",
+            "rounds": [
+                {
+                    "winner": "Franck",
+                    "discarder": "Anna",
+                    "hand_points": "9",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": "Marc",
+                    "discarder": "Franck",
+                    "hand_points": "12",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": "Sebastien",
+                    "discarder": null,
+                    "hand_points": "16",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": "Franck",
+                    "discarder": "Marc",
+                    "hand_points": "16",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": "Anna",
+                    "discarder": null,
+                    "hand_points": "16",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": "Franck",
+                    "discarder": "Anna",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": "Anna",
+                    "discarder": null,
+                    "hand_points": "12",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": "Sebastien",
+                    "discarder": "Franck",
+                    "hand_points": "17",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": "Sebastien",
+                    "discarder": null,
+                    "hand_points": "12",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": "Sebastien",
+                    "discarder": null,
+                    "hand_points": "12",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": "Franck",
+                    "discarder": "Anna",
+                    "hand_points": "11",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Franck": "0",
+                        "Marc": "0",
+                        "Sebastien": "0",
+                        "Anna": "0"
+                    }
+                }
+            ]
+        },
+        {
+            "players": [
+                "Math\u00e9o",
+                "Guilhem",
+                "Ghislaine",
+                "Isabelle L"
+            ],
+            "end_points": [
+                -65,
+                25,
+                125,
+                -85
+            ],
+            "date": "2026-12-19T14:10:36",
+            "rounds": [
+                {
+                    "winner": "Isabelle L",
+                    "discarder": "Math\u00e9o",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Guilhem",
+                    "discarder": null,
+                    "hand_points": "16",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Guilhem",
+                    "discarder": "Ghislaine",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Math\u00e9o",
+                    "discarder": "Isabelle L",
+                    "hand_points": "20",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Ghislaine",
+                    "discarder": "Guilhem",
+                    "hand_points": "20",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Isabelle L",
+                    "discarder": "Guilhem",
+                    "hand_points": "15",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Ghislaine",
+                    "discarder": "Guilhem",
+                    "hand_points": "21",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Ghislaine",
+                    "discarder": "Math\u00e9o",
+                    "hand_points": "26",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Guilhem",
+                    "discarder": "Math\u00e9o",
+                    "hand_points": "13",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Ghislaine",
+                    "discarder": null,
+                    "hand_points": "21",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Guilhem",
+                    "discarder": "Isabelle L",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": "Math\u00e9o",
+                    "discarder": null,
+                    "hand_points": "11",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Math\u00e9o": "0",
+                        "Guilhem": "0",
+                        "Ghislaine": "0",
+                        "Isabelle L": "0"
+                    }
+                }
+            ]
+        },
+        {
+            "players": [
+                "Christophe",
+                "Raphael",
+                "Fred",
+                "Kevin"
+            ],
+            "end_points": [
+                116,
+                -126,
+                -11,
+                21
+            ],
+            "date": "2026-12-19T14:10:47",
+            "rounds": [
+                {
+                    "winner": "Fred",
+                    "discarder": null,
+                    "hand_points": "19",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": null,
+                    "hand_points": "21",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": "Fred",
+                    "hand_points": "11",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Raphael",
+                    "discarder": "Kevin",
+                    "hand_points": "15",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Raphael",
+                    "discarder": "Fred",
+                    "hand_points": "13",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Raphael",
+                    "discarder": "Fred",
+                    "hand_points": "19",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Kevin",
+                    "discarder": "Raphael",
+                    "hand_points": "29",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": null,
+                    "hand_points": "14",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Kevin",
+                    "discarder": null,
+                    "hand_points": "11",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Kevin",
+                    "discarder": "Christophe",
+                    "hand_points": "12",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": "Kevin",
+                    "hand_points": "13",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "Raphael",
+                    "hand_points": "9",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Kevin",
+                    "discarder": null,
+                    "hand_points": "13",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "Raphael",
+                    "hand_points": "14",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": "Kevin",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "Raphael",
+                    "hand_points": "11",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Raphael": "0",
+                        "Fred": "0",
+                        "Kevin": "0"
+                    }
+                }
+            ]
+        },
+        {
+            "players": [
+                "Anna",
+                "Franck",
+                "Guilhem",
+                "Kevin"
+            ],
+            "end_points": [
+                171,
+                26,
+                33,
+                -230
+            ],
+            "date": "2026-12-19T16:23:15",
+            "rounds": [
+                {
+                    "winner": "Anna",
+                    "discarder": null,
+                    "hand_points": "14",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Guilhem",
+                    "discarder": null,
+                    "hand_points": "13",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Guilhem",
+                    "discarder": "Anna",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Franck",
+                    "discarder": "Kevin",
+                    "hand_points": "29",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Anna",
+                    "discarder": "Guilhem",
+                    "hand_points": "21",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Anna",
+                    "discarder": null,
+                    "hand_points": "14",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Guilhem",
+                    "discarder": "Franck",
+                    "hand_points": "9",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Anna",
+                    "discarder": null,
+                    "hand_points": "14",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Franck",
+                    "discarder": null,
+                    "hand_points": "15",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Kevin",
+                    "discarder": "Anna",
+                    "hand_points": "25",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Franck",
+                    "discarder": "Kevin",
+                    "hand_points": "11",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Franck",
+                    "discarder": "Anna",
+                    "hand_points": "12",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Anna",
+                    "discarder": "Kevin",
+                    "hand_points": "16",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Anna",
+                    "discarder": "Kevin",
+                    "hand_points": "26",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Guilhem",
+                    "discarder": null,
+                    "hand_points": "15",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Anna": "0",
+                        "Franck": "0",
+                        "Guilhem": "0",
+                        "Kevin": "0"
+                    }
+                }
+            ]
+        },
+        {
+            "players": [
+                "Marc",
+                "Isabelle Luong",
+                "Matheo",
+                "Christophe"
+            ],
+            "end_points": [
+                -141,
+                -32,
+                -35,
+                208
+            ],
+            "date": "2026-12-19T16:23:47",
+            "rounds": [
+                {
+                    "winner": "Marc",
+                    "discarder": "Matheo",
+                    "hand_points": "19",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Isabelle Luong",
+                    "discarder": "Christophe",
+                    "hand_points": "15",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": "Matheo",
+                    "hand_points": "15",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": null,
+                    "hand_points": "12",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": "Isabelle Luong",
+                    "hand_points": "11",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Isabelle Luong",
+                    "discarder": "Marc",
+                    "hand_points": "12",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": null,
+                    "hand_points": "23",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Matheo",
+                    "discarder": "Christophe",
+                    "hand_points": "20",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Isabelle Luong",
+                    "discarder": "Matheo",
+                    "hand_points": "22",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Matheo",
+                    "discarder": null,
+                    "hand_points": "15",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": null,
+                    "hand_points": "12",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Christophe",
+                    "discarder": "Marc",
+                    "hand_points": "14",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": "Matheo",
+                    "discarder": "Christophe",
+                    "hand_points": "11",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Marc": "0",
+                        "Isabelle Luong": "0",
+                        "Matheo": "0",
+                        "Christophe": "0"
+                    }
+                }
+            ]
+        },
+        {
+            "players": [
+                "Ghislaine",
+                "Fred",
+                "Rapha\u00ebl",
+                "S\u00e9bastien"
+            ],
+            "end_points": [
+                -103,
+                237,
+                50,
+                -184
+            ],
+            "date": "2026-12-19T16:23:53",
+            "rounds": [
+                {
+                    "winner": "Fred",
+                    "discarder": "Rapha\u00ebl",
+                    "hand_points": "12",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "S\u00e9bastien",
+                    "discarder": "Ghislaine",
+                    "hand_points": "13",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "Rapha\u00ebl",
+                    "hand_points": "16",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Ghislaine",
+                    "discarder": "Fred",
+                    "hand_points": "11",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Rapha\u00ebl",
+                    "discarder": "S\u00e9bastien",
+                    "hand_points": "22",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Rapha\u00ebl",
+                    "discarder": "Fred",
+                    "hand_points": "21",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Rapha\u00ebl",
+                    "discarder": null,
+                    "hand_points": "22",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Rapha\u00ebl",
+                    "discarder": "S\u00e9bastien",
+                    "hand_points": "13",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "Ghislaine",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "Rapha\u00ebl",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "S\u00e9bastien",
+                    "hand_points": "11",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Ghislaine",
+                    "discarder": "S\u00e9bastien",
+                    "hand_points": "14",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": null,
+                    "hand_points": "14",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "Rapha\u00ebl",
+                    "hand_points": "15",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": null,
+                    "hand_points": "13",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Ghislaine": "0",
+                        "Fred": "0",
+                        "Rapha\u00ebl": "0",
+                        "S\u00e9bastien": "0"
+                    }
+                }
+            ]
+        },
+        {
+            "players": [
+                "Yiting",
+                "Florian",
+                "Kevin",
+                "Marie"
+            ],
+            "end_points": [
+                -153,
+                139,
+                31,
+                -17
+            ],
+            "date": "2026-12-19T16:32:04",
+            "rounds": [
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": "Florian",
+                    "discarder": "Yiting",
+                    "hand_points": "27",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": "Florian",
+                    "discarder": "Yiting",
+                    "hand_points": "19",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": "Kevin",
+                    "discarder": "Yiting",
+                    "hand_points": "16",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": "Marie",
+                    "discarder": null,
+                    "hand_points": "19",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": "Kevin",
+                    "discarder": null,
+                    "hand_points": "14",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": "Florian",
+                    "discarder": "Marie",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": "Yiting",
+                    "discarder": "Marie",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": "Florian",
+                    "discarder": "Yiting",
+                    "hand_points": "12",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": "Florian",
+                    "discarder": "Yiting",
+                    "hand_points": "16",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Yiting": "0",
+                        "Florian": "0",
+                        "Kevin": "0",
+                        "Marie": "0"
+                    }
+                }
+            ]
+        },
+        {
+            "players": [
+                "Christophe",
+                "Marc",
+                "Marie",
+                "K\u00e9vin"
+            ],
+            "end_points": [
+                -212,
+                -95,
+                111,
+                196
+            ],
+            "date": "2026-12-19T18:44:25",
+            "rounds": [
+                {
+                    "winner": "Marie",
+                    "discarder": "K\u00e9vin",
+                    "hand_points": "12",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "K\u00e9vin",
+                    "discarder": "Christophe",
+                    "hand_points": "14",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "K\u00e9vin",
+                    "discarder": "Marie",
+                    "hand_points": "21",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "K\u00e9vin",
+                    "discarder": "Marc",
+                    "hand_points": "23",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "Marie",
+                    "discarder": null,
+                    "hand_points": "11",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "K\u00e9vin",
+                    "discarder": "Christophe",
+                    "hand_points": "11",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "Marc",
+                    "discarder": "Marie",
+                    "hand_points": "11",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "Marc",
+                    "discarder": "Christophe",
+                    "hand_points": "19",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "Marie",
+                    "discarder": "Marc",
+                    "hand_points": "19",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "Marie",
+                    "discarder": null,
+                    "hand_points": "10",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "K\u00e9vin",
+                    "discarder": "Christophe",
+                    "hand_points": "22",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "Marie",
+                    "discarder": "Marc",
+                    "hand_points": "14",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "Marc",
+                    "discarder": "K\u00e9vin",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": "K\u00e9vin",
+                    "discarder": "Marc",
+                    "hand_points": "29",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Christophe": "10",
+                        "Marc": "10",
+                        "Marie": "10",
+                        "K\u00e9vin": "-30"
+                    }
+                },
+                {
+                    "winner": "K\u00e9vin",
+                    "discarder": null,
+                    "hand_points": "15",
+                    "penalties": {
+                        "Christophe": "0",
+                        "Marc": "0",
+                        "Marie": "0",
+                        "K\u00e9vin": "0"
+                    }
+                }
+            ]
+        },
+        {
+            "players": [
+                "Fred",
+                "Florian",
+                "Yiting",
+                "Kevin"
+            ],
+            "end_points": [
+                159,
+                -120,
+                -3,
+                -36
+            ],
+            "date": "2026-12-19T18:44:54",
+            "rounds": [
+                {
+                    "winner": "Yiting",
+                    "discarder": "Florian",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Yiting",
+                    "discarder": null,
+                    "hand_points": "18",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": null,
+                    "discarder": null,
+                    "hand_points": "0",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Yiting",
+                    "discarder": "Kevin",
+                    "hand_points": "15",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Florian",
+                    "discarder": "Yiting",
+                    "hand_points": "25",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": null,
+                    "hand_points": "17",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Kevin",
+                    "discarder": "Yiting",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "Florian",
+                    "hand_points": "8",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": null,
+                    "hand_points": "10",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Yiting",
+                    "discarder": "Fred",
+                    "hand_points": "10",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "Kevin",
+                    "hand_points": "12",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": null,
+                    "hand_points": "11",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Fred",
+                    "discarder": "Kevin",
+                    "hand_points": "8",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Florian",
+                    "discarder": "Kevin",
+                    "hand_points": "12",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Kevin",
+                    "discarder": null,
+                    "hand_points": "14",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                },
+                {
+                    "winner": "Kevin",
+                    "discarder": null,
+                    "hand_points": "13",
+                    "penalties": {
+                        "Fred": "0",
+                        "Florian": "0",
+                        "Yiting": "0",
+                        "Kevin": "0"
+                    }
+                }
+            ]
         }
     ],
     "players": [
